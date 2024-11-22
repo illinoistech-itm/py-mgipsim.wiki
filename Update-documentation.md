@@ -8,5 +8,5 @@ Sphinx will translate Google style docstrings (https://www.sphinx-doc.org/en/mas
 Additional html documentation pages can be added by defining rst (https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html#paragraphs) files in the docs/source folder.\
 Currently sphinx uses a customized Read the docs theme, it can be further personalized.\
 The built HTML site can also be deployed locally by running in the docs/html folder: python -m http.server \
-Then it can be accessed via: http://localhost:8000/\
+Then it can be accessed via: http://localhost:8000/
 
