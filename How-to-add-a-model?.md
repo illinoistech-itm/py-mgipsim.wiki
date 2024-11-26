@@ -6,7 +6,7 @@
 * In the Inputs file:
    * Define all model inputs and their vectorization function (```as_array```).
 * In the Model file:
-   * Define a unique name in the Model class.
+   * Define a unique name in the Model class, same name should be given to the folder.
    * Diff. equations should be defined in the ```model``` function.
    * Initial conditions should be defined in the ```preprocessing``` function.
    * A ```from_scenario``` function has to be defined which passes the inputs, parameters, etc. from the scenario to the model. Unit conversions from the default units to the model specific ones is convenient to do in this function.
@@ -21,6 +21,9 @@
 
 ### Update VirtualCohort
 * Add the defined model to the virtual patient class in VirtualPatient/VirtualPatient.
+
+### Update plots
+* Update plotting function with specifics of the defined model.
 
 ### Optional: Controller compatibility
 * 
