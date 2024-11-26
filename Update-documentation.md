@@ -1,6 +1,7 @@
-Sphinx documentation generator is used in the docs branch.\
-The documentation is deployed to Github pages.
+Sphinx documentation generator is used in the gh-pages branch.\
+The documentation is automaticallz deployed to Github pages.
 
+### To build it locally:
 To install sphinx: ```pip install sphinx```\
 To build the html: go to the docs folder and run: ```sphinx-build -M html ./source . -a```\
 The output will be in the docs/html folder.\
